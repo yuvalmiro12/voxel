@@ -1,0 +1,174 @@
+{
+  "nav": {
+    "home": "Home",
+    "studio": "Studio",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Powered by AI",
+    "title": "Turn any image\ninto a real object",
+    "subtitle": "Upload a photo. Our AI creates a 3D model. We print it and ship it to your door.",
+    "cta": "Start Creating",
+    "ctaSecondary": "See Examples"
+  },
+  "howItWorks": {
+    "badge": "How it works",
+    "title": "Three simple steps",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Upload a photo",
+        "description": "Take or upload a photo of any object. A clean background gives the best results."
+      },
+      {
+        "number": "02",
+        "title": "AI creates a 3D model",
+        "description": "Our AI analyzes the image and builds a detailed 3D model in seconds."
+      },
+      {
+        "number": "03",
+        "title": "We print & ship",
+        "description": "Choose material, size, and color. We'll print it and ship to your home in 3-5 business days."
+      }
+    ]
+  },
+  "gallery": {
+    "badge": "Sample work",
+    "title": "What you can create",
+    "subtitle": "Real customer samples — from photo to printed object",
+    "hover": "See original"
+  },
+  "trust": {
+    "madeIn": "Made in Israel",
+    "quality": "100% Quality Guarantee",
+    "revisions": "Free Revisions",
+    "shipping": "Nationwide Shipping"
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Everything you need to know",
+    "items": [
+      {
+        "question": "What types of photos work best?",
+        "answer": "Photos with a clean background and a single object give the best results. Good lighting without harsh shadows is recommended. Supported formats: JPG, PNG, HEIC."
+      },
+      {
+        "question": "How long does printing take?",
+        "answer": "Model generation takes about 10 seconds. Print time depends on size and material — usually 2-8 hours. We ship within 3-5 business days."
+      },
+      {
+        "question": "What materials do you offer?",
+        "answer": "We offer standard PLA, high-strength PLA+, heat and moisture-resistant PETG, and high-precision Resin."
+      },
+      {
+        "question": "What is your returns policy?",
+        "answer": "If you're not happy with the result, we offer one free reprint. If still not satisfied — full refund."
+      },
+      {
+        "question": "Can I pick up in person?",
+        "answer": "Currently we ship nationwide only. We'll be opening pickup options soon."
+      }
+    ]
+  },
+  "studio": {
+    "title": "My Studio",
+    "upload": {
+      "title": "Upload an image",
+      "subtitle": "Drag & drop or click to choose",
+      "tips": "Best results: clean background, single object, good lighting",
+      "formats": "JPG, PNG, HEIC up to 10MB",
+      "orTry": "Or try one of these examples",
+      "processing": "Uploading...",
+      "error": "Upload failed, please try again"
+    },
+    "generating": {
+      "title": "Creating 3D model...",
+      "step1": "Detecting object",
+      "step2": "Estimating depth",
+      "step3": "Building 3D mesh",
+      "step4": "Adding textures",
+      "almost": "Almost done..."
+    },
+    "viewer": {
+      "rotate": "Rotate",
+      "reset": "Reset view",
+      "ar": "AR View",
+      "fullscreen": "Fullscreen",
+      "preview": "Preview"
+    },
+    "options": {
+      "title": "Print options",
+      "size": "Size",
+      "sizeSmall": "Small",
+      "sizeMedium": "Medium",
+      "sizeLarge": "Large",
+      "sizeCustom": "Custom",
+      "material": "Material",
+      "materialPLA": "PLA Standard",
+      "materialPLAPlus": "PLA+ Reinforced",
+      "materialPETG": "PETG Durable",
+      "materialResin": "Resin Precision",
+      "color": "Color",
+      "infill": "Infill Density",
+      "infillCollapsed": "Advanced",
+      "dimensions": "Dimensions"
+    },
+    "price": {
+      "total": "Total",
+      "material": "Material",
+      "printing": "Printing",
+      "setup": "Setup",
+      "shipping": "Free shipping",
+      "delivery": "Arrives in 3-5 business days",
+      "volume": "Volume",
+      "weight": "Weight",
+      "printTime": "Print time",
+      "hours": "hrs",
+      "grams": "g",
+      "addToCart": "Order Now",
+      "configure": "Choose options"
+    }
+  },
+  "order": {
+    "title": "Order details",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Full address",
+    "note": "Notes for the team (optional)",
+    "notePlaceholder": "Special requests, additional finishes...",
+    "summary": "Order summary",
+    "place": "Place Order",
+    "placing": "Placing order...",
+    "total": "Total"
+  },
+  "confirmation": {
+    "title": "Order confirmed!",
+    "subtitle": "Thank you for your order. We'll send you an email update.",
+    "orderNumber": "Order number",
+    "timeline": {
+      "received": "Received",
+      "printing": "Printing",
+      "shipping": "On its way",
+      "delivered": "Delivered"
+    },
+    "track": "Track your order",
+    "another": "Create another object"
+  },
+  "common": {
+    "back": "Back",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Try again",
+    "close": "Close"
+  },
+  "footer": {
+    "tagline": "From imagination to reality",
+    "rights": "All rights reserved",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  }
+}
